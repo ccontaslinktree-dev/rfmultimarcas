@@ -118,7 +118,7 @@
   }
 
   body {
-    background: var(--gradient-bg);
+    background: #000;
     background-attachment: fixed;
     color: var(--color-foreground);
     font-family: var(--font-sans);
