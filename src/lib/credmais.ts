@@ -1,4 +1,4 @@
-export type Customer={id:string;name:string;phone:string;cpf:string;address:string;notes:string;docs:string[]};
+export type Customer={id:string;name:string;phone:string;phone2?:string;rating?:"Bom"|"Médio"|"Ruim";renewalNote?:string;renewalPercent?:number;archived?:boolean;cpf:string;address:string;notes:string;docs:string[]};
 export type Loan={id:string;customer:string;principal:number;rate:number;first:string;issued:string;weeks:number;parts:Part[]};
 export type Part={id:string;date:string;principal:number;interest:number;paid:number;paidAt?:string};
 export type Movement={id:string;type:"aporte"|"retirada"|"despesa";amount:number;date:string;note:string};
